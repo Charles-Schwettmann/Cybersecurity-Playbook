@@ -36,14 +36,27 @@ The project was inspired by a fictional business scenario encountered during the
 
 ## Project Documentation
 
-The following documents are planned as part of this portfolio project:
+| Document | Description |
+| --- | --- |
+| [Security Audit](Security-Audit.md) | Internal security audit methodology and controls assessment |
+| [Compliance Assessment](Compliance-Assessment.md) | PCI DSS, GDPR, and SOC 2 assessment methodology |
+| [Security Recommendations](Security-Recommendations.md) | Security improvements and risk mitigation strategies |
+| [Disaster Recovery Plan](Disaster-Recovery-Plan.md) | Backup strategies and recovery procedures |
+| [Incident Response Plan](Incident-Response-Plan.md) | Incident detection, containment, and recovery procedures |
+| [Risk Register](Risk-Register.md) | Risk identification, scoring, and mitigation priorities |
 
-- Security Audit
-- Compliance Assessment
-- Security Recommendations
-- Disaster Recovery Plan
-- Incident Response Plan
-- Risk Register
+## Project Highlights
+
+- Identified 11 cybersecurity risk areas.
+- Classified 6 risks as critical and 5 as high.
+- Developed five comprehensive security improvement strategies.
+- Proposed a 45-minute Recovery Point Objective (RPO).
+- Proposed an eight-hour Recovery Time Objective (RTO).
+- Incorporated the 3-2-1-1-0 backup strategy.
+- Developed disaster recovery and incident response plans.
+- Established proposed risk remediation timelines.
+
+All risk ratings and operational targets are illustrative and were developed for this simulated portfolio project.
 
 ## Skills Demonstrated
 
