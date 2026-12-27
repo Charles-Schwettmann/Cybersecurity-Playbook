@@ -26,11 +26,11 @@ laboratory exercises, and technical projects.
 
 | Section | Topic |
 |---|---|
-| 01 | Security Fundamentals |
+| 01 | [Security Fundamentals](01-Security-Fundamentals/) |
 | 02 | Security Frameworks and Controls |
 | 03 | Risk Management |
-| 04 | Security Audits |
-| 05 | Network Security |
+| 04 | [Security Audits](04-Security-Audits/) |
+D| 05 | Network Security |
 | 06 | Linux and SQL |
 | 07 | Threats and Vulnerabilities |
 | 08 | Incident Response |
@@ -43,6 +43,41 @@ laboratory exercises, and technical projects.
 | 15 | Identity and Access Management |
 | 16 | Practical Labs and Projects |
 | 17 | Security Templates and Checklists |
+
+## Cybersecurity Projects
+
+### Botium Toys - Simulated Cybersecurity Audit
+
+This project demonstrates the practical application of cybersecurity auditing, risk management, security controls assessment, compliance evaluation, disaster recovery, and incident response planning within a simulated business environment.
+
+**Project Documentation:**
+
+| Document | Description |
+| --- | --- |
+| [Project Overview](04-Security-Audits/Botium-Toys/README.md) | Project scope and objectives |
+| [Security Audit](04-Security-Audits/Botium-Toys/Security-Audit.md) | Internal security controls assessment |
+| [Compliance Assessment](04-Security-Audits/Botium-Toys/Compliance-Assessment.md) | PCI DSS, GDPR, and SOC 2 concepts |
+| [Security Recommendations](04-Security-Audits/Botium-Toys/Security-Recommendations.md) | Security improvements and risk mitigation |
+| [Disaster Recovery Plan](04-Security-Audits/Botium-Toys/Disaster-Recovery-Plan.md) | Backup and recovery procedures |
+| [Incident Response Plan](04-Security-Audits/Botium-Toys/Incident-Response-Plan.md) | Incident response and reporting procedures |
+| [Risk Register](04-Security-Audits/Botium-Toys/Risk-Register.md) | Risk identification and prioritization |
+
+**Skills Demonstrated:**
+
+- Cybersecurity auditing
+- Security controls assessment
+- Risk management and mitigation
+- Regulatory compliance assessment
+- Identity and access management
+- Disaster recovery and business continuity
+- Incident response planning
+- Technical documentation
+
+**Associated Training:** Google Cybersecurity Professional Certificate
+
+**Project Status:** Completed - Educational Simulation
+
+This project is based on a fictional business scenario. Proposed controls, risk ratings, and operational targets are illustrative and do not represent an actual organizational audit.
 
 ## Security Frameworks and Standards
 
